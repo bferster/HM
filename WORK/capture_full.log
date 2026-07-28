@@ -1,5 +1,0 @@
-=== L2RW02 (289 frames) ===
-PAGE: %cERROR%c core/src/loader.rs:1113%c Error during LoadVars load of "http://127.0.0.1:50923/HELP_KEYTERMS/KT/XML/L1KTE01.xml": HttpNotOk("Got Not Found", 404, false, 0) color: red; background: #444 color: gray; font-style: italic color: inherit
-Saved video_frames_full/L2RW02
-=== L2RW03 (438 frames) ===
-PAGE: %cERROR%c core/src/loader.rs:1113%c Error during LoadVars load of "http://127.0.0.1:51441/HELP_KEYTERMS/KT/XML/L1KTE01.xml": HttpNotOk("Got Not Found", 404, false, 0) color: red; background: #444 color: gray; font-style: italic color: inherit
