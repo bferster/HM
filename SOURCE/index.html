@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Numbers Make Sense</title>
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="https://code.jquery.com/ui/1.13.2/themes/base/jquery-ui.css">
+</head>
+<body>
+<div id="app-root"></div>
+
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="https://code.jquery.com/ui/1.13.2/jquery-ui.min.js"></script>
+<script src="app.js"></script>
+<script src="lesson2.js"></script>
+<script>
+  $(function () {
+    const params = new URLSearchParams(window.location.search);
+    const lessonNumber = parseInt(params.get('lesson'), 10) || 2;
+    const lessons = { 2: () => new Lesson2() };
+    const factory = lessons[lessonNumber];
+    if (!factory) {
+      $('#app-root').html(
+        '<div style="color:#eee;font-family:sans-serif;padding:40px;text-align:center;">' +
+        'Lesson ' + lessonNumber + ' has not been converted yet.</div>'
+      );
+      return;
+    }
+    const lesson = factory();
+    lesson.mount('#app-root');
+  });
+</script>
+</body>
+</html>

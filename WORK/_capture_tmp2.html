@@ -1,0 +1,10 @@
+<!doctype html><html><body style="margin:0">
+    <script src="/WORK/node_modules/@ruffle-rs/ruffle/ruffle.js"></script>
+    <div id="c" style="width:800px;height:600px;"></div>
+    <script>
+      const ruffle = window.RufflePlayer.newest();
+      const player = ruffle.createPlayer();
+      player.style.width="800px"; player.style.height="600px";
+      document.getElementById("c").appendChild(player);
+      player.load("/Flash/Lesson/index_local.swf");
+    </script></body></html>
